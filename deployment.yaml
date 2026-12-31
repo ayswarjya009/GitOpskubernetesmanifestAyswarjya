@@ -18,7 +18,7 @@ spec:
         app: flaskdemo
     spec:
       containers:
-      - image: ayswarjya009/test:13
+      - image: rakhi12345/test:42
         name: flaskdemo
         resources: {}
 status: {}
